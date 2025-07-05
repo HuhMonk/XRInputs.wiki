@@ -10,19 +10,25 @@ using XRInputs;
 If You Want To Call A Function When Action Is Triggered
 ```csharp
 XRInputs.OnThumbStickPressed += OnThumbstickDown;
-XRInputs.OnThumbStickPressed += OnThumbStickUp;
+XRInputs.OnThumbStickReleased += OnThumbStickUp;
+
 XRInputs.OnGripPressed += OnGripDown;
 XRInputs.OnGripReleased += OnGripUp;
+
 XRInputs.OnTriggerPressed += OnTriggerDown;
 XRInputs.OnTriggerReleased += OnTriggerUp;
+
 XRInputs.OnPrimaryButtonPressed += OnPrimaryDown;
 XRInputs.OnPrimaryButtonReleased += OnPrimaryUp;
+
 XRInputs.OnSecondaryButtonPressed += OnSecondaryDown;
 XRInputs.OnSecondaryButtonReleased += OnSecondaryUp;
+
 XRInputs.OnMenuButtonPressed += OnMenuDown;
 XRInputs.OnMenuButtonReleased += OnMenuUp;
-XRInputs.OnLeftHandDisconnect += OnLeftControllerDisconnect;
-XRInputs.OnRightHandDisconnect += OnRightControllerDisconnect;
+
+XRInputs.OnControllerDisconnect += OnControllerDisconnection;
+XRInputs.OnControllerReconnect+= OnControllerReconnection;
 ```
 ### Make sure the functions you call have
 ```csharp
