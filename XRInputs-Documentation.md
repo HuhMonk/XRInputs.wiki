@@ -24,7 +24,10 @@ XRInputs.OnMenuButtonReleased += OnMenuUp;
 XRInputs.OnLeftHandDisconnect += OnLeftControllerDisconnect;
 XRInputs.OnRightHandDisconnect += OnRightControllerDisconnect;
 ```
-
+### Make sure the functions you call have
+```csharp
+public void Function(XRHand Hand)
+```
 ## Callings
 
 ### Grip : Side Button
