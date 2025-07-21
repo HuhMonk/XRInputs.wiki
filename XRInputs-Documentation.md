@@ -7,28 +7,29 @@ using XRInputs;
 ```
 
 ## Actions
-If You Want To Call A Function When Action Is Triggered
+If You Want To Call A Function When Action Is Triggered : make sure before XRInputs.On(Specify hand Right or Left then the rest)GripPressed
 ```csharp
-XRInputs.OnThumbStickPressed += OnThumbstickDown;
-XRInputs.OnThumbStickReleased += OnThumbStickUp;
+XRInputs.OnRightThumbStickPressed += OnRightThumbstickDown;
+XRInputs.OnLeftThumbStickReleased += OnLeftThumbStickUp;
 
-XRInputs.OnGripPressed += OnGripDown;
-XRInputs.OnGripReleased += OnGripUp;
+XRInputs.OnRightGripPressed += OnRightGripDown;
+XRInputs.OnLeftGripReleased += OnLeftGripUp;
 
-XRInputs.OnTriggerPressed += OnTriggerDown;
-XRInputs.OnTriggerReleased += OnTriggerUp;
+XRInputs.OnRightTriggerPressed += OnRightTriggerDown;
+XRInputs.OnLeftTriggerReleased += OnLeftTriggerUp;
 
-XRInputs.OnPrimaryButtonPressed += OnPrimaryDown;
-XRInputs.OnPrimaryButtonReleased += OnPrimaryUp;
+XRInputs.OnRightPrimaryButtonPressed += OnRightPrimaryDown;
+XRInputs.OnLeftPrimaryButtonReleased += OnLeftPrimaryUp;
 
-XRInputs.OnSecondaryButtonPressed += OnSecondaryDown;
-XRInputs.OnSecondaryButtonReleased += OnSecondaryUp;
+XRInputs.OnRightSecondaryButtonPressed += OnRightSecondaryDown;
+XRInputs.OnLeftSecondaryButtonReleased += OnLeftSecondaryUp;
 
+// only left hand menu button
 XRInputs.OnMenuButtonPressed += OnMenuDown;
 XRInputs.OnMenuButtonReleased += OnMenuUp;
 
-XRInputs.OnControllerDisconnect += OnControllerDisconnection;
-XRInputs.OnControllerReconnect+= OnControllerReconnection;
+XRInputs.OnRightControllerDisconnect += OnRightControllerDisconnection;
+XRInputs.OnLeftControllerReconnect += OnLeftControllerReconnection;
 ```
 ### Make sure the functions you call have
 ```csharp
