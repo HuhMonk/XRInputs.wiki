@@ -28,8 +28,6 @@ XRInputs.OnLeftSecondaryButtonReleased += OnLeftSecondaryUp;
 XRInputs.OnMenuButtonPressed += OnMenuDown;
 XRInputs.OnMenuButtonReleased += OnMenuUp;
 
-XRInputs.OnRightControllerDisconnect += OnRightControllerDisconnection;
-XRInputs.OnLeftControllerReconnect += OnLeftControllerReconnection;
 ```
 ## Callings
 
